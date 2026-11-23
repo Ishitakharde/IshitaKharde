@@ -47,6 +47,21 @@ I enjoy analysing data, understanding business requirements, identifying trends,
   
 
 ---
+## 💼 Internship Experience
+
+### Project Intern – IIT Bombay
+*October – March*
+
+- Worked on a Deep Learning-based Brain Tumor Detection project using MRI brain images.
+- Developed an image classification model using the Xception Convolutional Neural Network (CNN) architecture with TensorFlow and Keras.
+- Performed image preprocessing, normalization, data augmentation, model training, and performance evaluation.
+- Classified MRI images into four categories: Glioma, Meningioma, Pituitary Tumor, and No Tumor.
+- Evaluated model performance using accuracy, precision, recall, F1-score, and confusion matrix.
+- Achieved **82.74% testing accuracy** in the reported internship evaluation.
+
+**Technologies:** Python | TensorFlow | Keras | Xception CNN | NumPy | Pandas | Matplotlib | Scikit-learn
+
+**Project Repository:[Brain Tumor Detection using Xception CNN](https://github.com/Ishitakharde/Brain-Tumor-Detection-using-Xception-CNN)
 
 ## 🚀 Featured Projects
 
