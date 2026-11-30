@@ -39,7 +39,7 @@ Git | GitHub | VS Code | MySQL Workbench
 
 ## 💼 Experience
 
-### Research Intern – Digital Signal Processing (DSP)
+### Project Intern – Digital Signal Processing (DSP)
 **Indian Institute of Technology (IIT) Bombay** | October – March
 
 **Brain Tumor Detection using Deep Learning** | [View Project](https://github.com/Ishitakharde/Brain-Tumor-Detection-using-Xception-CNN)
